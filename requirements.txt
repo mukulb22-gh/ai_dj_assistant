@@ -1,0 +1,6 @@
+streamlit
+crewai
+groq
+pandas
+google-generativeai
+crewai-tools
